@@ -1,0 +1,33 @@
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/
+*.whl
+
+# Test caches
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+

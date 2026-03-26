@@ -1,0 +1,28 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.list-group-item {
+    font-size: 1.05rem;
+    padding: 1rem 1.5rem;
+}
+
+.badge {
+    font-size: 1rem;
+    padding: 0.5em 1em;
+}
+
+footer.footer {
+    margin-top: 2rem;
+    background: #e9ecef;
+    border-top: 1px solid #dee2e6;
+} 
